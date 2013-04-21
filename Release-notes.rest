@@ -1,13 +1,13 @@
-===============================
- Release notes for Blosc 1.2.0
-===============================
+=============================
+ Release notes for Blosc 1.2
+=============================
 
 :Author: Francesc Alted
 :Contact: faltet@gmail.com
 :URL: http://www.blosc.org
 
-Changes from 1.1.5 to 1.2.0
-===========================
+Changes from 1.1.5 to 1.2
+=========================
 
 - Now it is possible to call Blosc simultaneously from a parent threaded
   application without problems.  This has been solved by setting a
