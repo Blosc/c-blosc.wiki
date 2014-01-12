@@ -41,7 +41,7 @@ where you pass the library that you want to use (currently "blosclz",
 future).
 
 You can map between compressor names and its codes for the current
-build through these functions:
+build through these functions::
 
   int blosc_compcode_to_compname(int compcode, char **compname);
   int blosc_compname_to_compcode(const char *compname);
